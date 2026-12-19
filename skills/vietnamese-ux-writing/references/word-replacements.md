@@ -92,6 +92,15 @@ Ba lỗi người dùng đã bắt được nhiều lần trong chữ do model v
 | cứ lo không dứt, cứ nghĩ liên miên | nỗi lo kéo dài cả ngày, suy nghĩ liên miên |
 | cứ chớp mắt, cứ quay về, cứ nhắm lại | có thể chớp mắt khi cần, hãy quay về, hãy nhắm lại |
 
+**4. Nhãn và tiêu đề theo khuôn AI.** Nhãn dạng câu hỏi tự đặt cho chính màn hình ("Bài này giúp gì", "Vì sao điều này quan trọng", "Điều bạn cần biết", "Cách hoạt động") là khuôn quen của văn AI. Dùng nhãn thường của giao diện hoặc nói thẳng nội dung.
+
+| Tránh | Dùng |
+|---|---|
+| Bài này giúp gì | Tìm hiểu thêm (hoặc nói thẳng nội dung) |
+| Vì sao điều này quan trọng | (bỏ nhãn, viết thẳng câu) |
+
+**5. Ký hiệu thừa.** Không đặt dấu chấm tròn (•) hay gạch đầu dòng trước một dòng duy nhất; danh sách chỉ dùng ký hiệu khi có từ hai mục trở lên và mục thật sự là danh sách.
+
 Không áp quy tắc 3 cho từ vốn đứng một mình được trong văn viết ("ngại", "lo" trong "nỗi lo").
 
 ## Văn hành chính
