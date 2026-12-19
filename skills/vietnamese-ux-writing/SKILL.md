@@ -58,7 +58,7 @@ Các lỗi thường gặp nhất. Bảng đầy đủ nằm trong `references/`
 
 1. Xác định loại chuỗi (nút, lỗi, màn hình trống…) và đọc mẫu tương ứng trong `references/microcopy-patterns.md`.
 2. Viết theo quy ước có sẵn của dự án: xưng hô, cách gọi người dùng, kiểu đặt dấu. Nếu dự án chưa có quy ước, dùng mặc định trong `references/terminology-and-spelling.md` và ghi lại quy ước đã chọn vào tài liệu của dự án (`CLAUDE.md`, `AGENTS.md` hoặc tương đương) để lần sau dùng lại.
-3. Đối chiếu bảng `references/word-replacements.md` trước khi kết thúc.
+3. Đối chiếu bảng `references/word-replacements.md` trước khi kết thúc, và rà riêng mục "Câu cụt, văn dịch, chữ nói tắt": ba lỗi model hay mắc nhất.
 
 ### Rà soát copy có sẵn
 

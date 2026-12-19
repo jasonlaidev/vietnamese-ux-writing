@@ -6,6 +6,7 @@ Bảng từ cần thay khi viết và rà soát copy, gom từ các lỗi thư�
 
 - [Khẩu ngữ](#khẩu-ngữ)
 - [Thông báo lỗi và hướng dẫn](#thông-báo-lỗi-và-hướng-dẫn)
+- [Câu cụt, văn dịch, chữ nói tắt](#câu-cụt-văn-dịch-chữ-nói-tắt)
 - [Văn hành chính](#văn-hành-chính)
 - [Từ tiếng Anh](#từ-tiếng-anh)
 - [Từ giữ nguyên](#từ-giữ-nguyên)
@@ -41,6 +42,8 @@ Bảng từ cần thay khi viết và rà soát copy, gom từ các lỗi thư�
 | lên món, lên đơn | lập thực đơn, tạo đơn hàng |
 | luôn ("nhập luôn", "làm luôn") | bỏ; hoặc "ngay" |
 | không sao ("ăn thì không sao") | không ảnh hưởng nhiều |
+| lúc này ("mặc định là lúc này", "về lúc này") | thời điểm hiện tại |
+| lẫn lộn ("cát hung lẫn lộn"), cân (đánh giá "cân") | nêu rõ kết quả, ví dụ "có cả yếu tố tốt và xấu" |
 
 ## Thông báo lỗi và hướng dẫn
 
@@ -55,6 +58,41 @@ Bảng từ cần thay khi viết và rà soát copy, gom từ các lỗi thư�
 | Giao dịch xong nhưng … | Giao dịch đã hoàn tất nhưng … |
 | Đăng nhập trước, để … | Vui lòng đăng nhập để … |
 | … không hợp lệ (đứng một mình) | nêu yêu cầu đúng: "Mật khẩu cần có ít nhất 8 ký tự." |
+
+## Câu cụt, văn dịch, chữ nói tắt
+
+Ba lỗi người dùng đã bắt được nhiều lần trong chữ do model viết. Rà riêng ba lỗi này sau mỗi lượt viết, đọc to từng câu như người Việt nói với nhau.
+
+**1. Câu cụt kiểu ghi chú.** Mảnh câu không chủ ngữ hoặc không động từ, nối bằng dấu phẩy hay chấm phẩy; mỗi mục trong danh sách một kiểu câu. Viết câu đủ ý, cả danh sách dùng chung một cấu trúc, không dùng dấu chấm phẩy trong dòng giao diện.
+
+| Tránh | Dùng |
+|---|---|
+| Hạ cơn lo nhanh, trước hoặc sau chuyện khó | Khi cần bình tĩnh lại nhanh. |
+| Đầu óc cứ chạy không ngừng; tập cùng một giờ mỗi ngày | Khi đầu óc cứ nghĩ liên miên. |
+
+**2. Văn dịch sát chữ từ tiếng Anh.** Cụm từ ghép theo trật tự tiếng Anh mà người Việt không nói. Viết từ ý, không dịch từ chữ; thuật ngữ không có tên tiếng Việt thống nhất thì giữ tên gốc.
+
+| Tránh | Dùng |
+|---|---|
+| gọi tên cảm xúc | nói ra cảm xúc |
+| đặt bút xuống | dừng bút |
+| trở lại với hiện tại, kéo mình về hiện tại | (viết lại theo ý: "đầu óc rối bời", "bình tĩnh lại") |
+| thay vì … | (viết lại câu) |
+| Thở dài sinh lý (physiological sigh) | Cyclic sighing (giữ tên gốc) |
+
+**3. Chữ nói tắt và giọng văn nói.** Dạng rút gọn hoặc cấu trúc chỉ dùng khi nói, viết thành chữ thì thiếu hoặc quá suồng sã. Dùng đủ từ, viết như văn viết.
+
+| Tránh | Dùng |
+|---|---|
+| đang hoảng, cơn hoảng | đang hoảng sợ, cơn hoảng loạn |
+| cứ né mãi, né nói chuyện | cứ né tránh mãi, né tránh nói chuyện |
+| cứ lo không dứt | cứ lo lắng không dứt |
+| buồn (đứng trong danh sách) | buồn bã |
+| cứ né tránh mãi, cứ trì hoãn mãi | đang né tránh một việc, đang trì hoãn một việc |
+| cứ lo không dứt, cứ nghĩ liên miên | nỗi lo kéo dài cả ngày, suy nghĩ liên miên |
+| cứ chớp mắt, cứ quay về, cứ nhắm lại | có thể chớp mắt khi cần, hãy quay về, hãy nhắm lại |
+
+Không áp quy tắc 3 cho từ vốn đứng một mình được trong văn viết ("ngại", "lo" trong "nỗi lo").
 
 ## Văn hành chính
 
@@ -76,6 +114,7 @@ Người dùng phổ thông không phải kỹ sư. Dịch khi đã có từ ti�
 
 | Tránh | Dùng |
 |---|---|
+| form (trên form, điền form) | tên màn cụ thể ("màn lập trận"), hoặc biểu mẫu |
 | order | đơn hàng |
 | checkout | thanh toán |
 | feedback | góp ý, phản hồi |
